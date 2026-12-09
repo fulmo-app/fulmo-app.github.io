@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – Fulmo</title>
+  <meta name="description" content="Privacy policy for the Fulmo app and this website: no account, no tracking, no ads.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://fulmo-app.github.io/en/privacy.html">
+  <link rel="alternate" hreflang="de" href="https://fulmo-app.github.io/datenschutz.html">
+  <link rel="alternate" hreflang="en" href="https://fulmo-app.github.io/en/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://fulmo-app.github.io/datenschutz.html">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="../icon.png" alt="">Fulmo</a>
+      <div class="header-end">
+        <nav class="nav" aria-label="Main menu">
+          <a href="support.html">Help</a>
+          <a class="hide-small" href="privacy.html" aria-current="page">Privacy</a>
+          <a class="hide-small" href="imprint.html">Imprint</a>
+        </nav>
+        <nav class="lang" aria-label="Language">
+          <a lang="de" href="../datenschutz.html" hreflang="de">Deutsch</a>
+          <a lang="en" aria-current="true">English</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="wrap narrow">
+        <h1>Privacy Policy</h1>
+        <p class="meta">For the “Fulmo” app (iPhone, iPad, Mac) and this website · Last updated: November 2026</p>
+
+        <div class="callout">
+          <p><strong>In short:</strong> Fulmo has no user account, no ads, no tracking and no analytics. Your playlists, settings and favourites stay on your devices. As the developer, I receive no data about you or about what you watch.</p>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <ol>
+            <li><a href="#en-controller">Controller</a></li>
+            <li><a href="#en-device">Data on your device</a></li>
+            <li><a href="#en-playlists">Your playlists and providers</a></li>
+            <li><a href="#en-tmdb">Film information from TMDB</a></li>
+            <li><a href="#en-icloud">iCloud sync (optional)</a></li>
+            <li><a href="#en-purchases">In-app purchases</a></li>
+            <li><a href="#en-crashes">Crash reports and TestFlight</a></li>
+            <li><a href="#en-reminders">Reminders and trailers</a></li>
+            <li><a href="#en-website">This website and contact</a></li>
+            <li><a href="#en-rights">Your rights</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="en-controller">1. Controller</h2>
+        <address>
+          Markus Zimmermann<br>
+          Hoitlinger Straße 13c<br>
+          38473 Tiddische<br>
+          Germany<br>
+          Email: fulmo.support@gmail.com
+        </address>
+
+        <h2 id="en-device">2. Data on your device</h2>
+        <p>Fulmo stores everything it needs only locally on your device: your sources (name, playlist or server address, username, programme guide address), channel lists, guide data, cached images, profiles, favourites, recently watched, playback progress, ratings used for recommendations, and settings (the parental PIN is stored only as a hash). <strong>Passwords</strong> of your sources (and your own TMDB key, if you enter one) are kept in Apple’s <strong>Keychain</strong>. Recommendations are computed on the device. Storing this data is strictly necessary to provide the app (§ 25(2) no. 2 TDDDG); legal basis: Art. 6(1)(b) GDPR. Deleting the app removes this data.</p>
+
+        <h2 id="en-playlists">3. Your playlists and providers</h2>
+        <p>Fulmo includes no content. When you add an M3U playlist, an Xtream login or an XMLTV guide, the app connects <strong>directly</strong> to the address you entered. That server receives your IP address, time, app details (user agent) and, for Xtream, your username and password. You choose the provider; the provider is responsible for processing on its servers under its own privacy policy. I have no access to it.</p>
+
+        <h2 id="en-tmdb">4. Film information from TMDB</h2>
+        <p>If Premium is active (free for everyone during the beta) and you have not chosen “provider only” in the settings, Fulmo fetches descriptions, posters, ratings, cast and trailers from <strong>The Movie Database (TMDB)</strong>, USA:</p>
+        <ul>
+          <li>Searches (title, year, language) go through Fulmo’s relay at <code>zapp-tmdb.zapp-tv.workers.dev</code>, run by <strong>Cloudflare, Inc.</strong> (USA) as a processor. Cloudflare technically receives your IP address. The relay forwards only the search to TMDB – <strong>not</strong> your IP address – and caches answers. I do not analyse access or keep per-user logs.</li>
+          <li>Posters and backdrops are loaded directly from <code>image.tmdb.org</code>, which receives your IP address.</li>
+          <li>If you enter your own TMDB key, the app queries <code>api.themoviedb.org</code> directly.</li>
+        </ul>
+        <p>Legal basis: Art. 6(1)(f) GDPR (showing information about your titles without requiring an account or key). Transfers to the USA rely on the <strong>EU-US Data Privacy Framework</strong> (Cloudflare is certified) and EU Standard Contractual Clauses. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+
+        <h2 id="en-icloud">5. iCloud sync (optional)</h2>
+        <p>If you turn on iCloud sync (off by default), Fulmo stores your sources (only name, type and settings – no address, user name or password), profiles, per-profile favourites, recently watched, hidden groups, playback progress, reminders and ratings, and parental-lock groups in <strong>your own iCloud account</strong>. Login details (address or link, user name, password, programme-guide address) sync only via the end-to-end encrypted iCloud Keychain, which not even Apple can read. Fulmo runs no server of its own; I have no access to your iCloud data. Apple’s privacy policy applies. Legal basis: Art. 6(1)(b) GDPR. You can turn it off at any time. The data stays in your iCloud even if you delete the app, so after a reinstall and turning sync on again it reappears. You can delete it under Settings → [your name] → iCloud → Manage Account Storage → Fulmo (on Mac: System Settings → [your name] → iCloud); remove the login details in Keychain.</p>
+
+        <h2 id="en-purchases">6. In-app purchases</h2>
+        <p>Purchases are handled entirely by Apple via the App Store. I receive no payment data, name or email address; the app only checks on the device whether a purchase exists.</p>
+
+        <h2 id="en-crashes">7. Crash reports and TestFlight</h2>
+        <p>Fulmo contains no analytics or crash SDKs. Apple may share anonymous crash reports and diagnostics with me only if you agreed in your device settings (“Share with App Developers”). As a TestFlight beta tester, Apple shares your email or name (depending on the invitation) and any feedback you send via TestFlight, which I use only for the beta.</p>
+
+        <h2 id="en-reminders">8. Reminders and trailers</h2>
+        <p>Programme reminders are local notifications; nothing is sent to a server. Tapping a trailer opens YouTube (Google) in your browser or the YouTube app.</p>
+
+        <h2 id="en-website">9. This website and contact</h2>
+        <p>This website is hosted on <strong>GitHub Pages</strong> (GitHub, Inc., USA). GitHub processes your IP address and request data in server logs to deliver and secure the site (Art. 6(1)(f) GDPR; GitHub is certified under the EU-US Data Privacy Framework). The site uses no cookies, no analytics or tracking, and loads nothing from third-party servers.</p>
+        <p><strong>Contact by email:</strong> If you write to fulmo.support@gmail.com, your message and email address are stored in a mailbox at Google (Google Ireland Ltd., Dublin). I use them only to answer your request and delete them once it is resolved (Art. 6(1)(b) or (f) GDPR).</p>
+        <p><strong>Error log:</strong> Only if you tap “Send error log” under “About Fulmo” in the app, Fulmo prepares an email to fulmo.support@gmail.com with a text file. It contains the app version, device type, system version, language, type and number of your playlists and the app’s technical messages from the last six hours (e.g. connection drops). The app removes addresses, user names, passwords and email addresses first. You see the email before sending and send it yourself; nothing is transferred without you. I use the log only to solve your problem and delete it together with your request (Art. 6(1)(b) or (f) GDPR).</p>
+
+        <h2 id="en-rights">10. Your rights</h2>
+        <p>You have the right of access, rectification, erasure, restriction, data portability and objection (Art. 15–21 GDPR). Contact: fulmo.support@gmail.com. You may also lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), e.g. in your country of residence or the one responsible for me: Die Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover. In case of doubt, the German version prevails.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Fulmo – a private project by Markus Zimmermann</span>
+      <nav aria-label="Legal">
+        <a href="./">Home</a>
+        <a href="support.html">Help &amp; contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="imprint.html">Imprint</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

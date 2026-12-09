@@ -45,6 +45,7 @@ body {
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 h1, h2, h3 {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -77,6 +78,14 @@ code { font: 0.92em ui-monospace, "SF Mono", Menlo, Consolas, monospace; backgro
 .nav { display: flex; gap: 18px; font-size: 0.92rem; }
 .nav a { color: var(--muted); }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); text-decoration: none; }
+.header-end { display: flex; align-items: center; gap: 18px; }
+
+/* Sprache: „Deutsch | English“, die aktuelle Sprache ist Text, die andere ein Link zur selben Seite */
+.lang { display: flex; align-items: center; font-size: 0.85rem; padding-left: 18px; border-left: 1px solid var(--line); }
+.lang a { color: var(--muted); padding: 4px 2px; }
+.lang a + a { margin-left: 10px; }
+.lang a[aria-current] { color: var(--text); font-weight: 600; }
+.lang a[href]:hover { color: var(--text); }
 
 /* Start: großer Kopfbereich */
 .hero { position: relative; padding: 88px 0 64px; text-align: center; overflow: hidden; }
@@ -86,12 +95,8 @@ code { font: 0.92em ui-monospace, "SF Mono", Menlo, Consolas, monospace; backgro
 }
 .hero-icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 18px 50px var(--glow), 0 2px 6px rgba(0,0,0,.18); }
 .hero h1 { margin-top: 28px; }
-.gradient-text {
-  background: linear-gradient(100deg, var(--accent-2), var(--accent));
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
 .lead { font-size: clamp(1.08rem, 2.2vw, 1.3rem); color: var(--muted); max-width: 640px; margin: 0 auto 1.8em; }
-.platforms { font-size: 0.9rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 1.4em; }
+.platforms { font-size: 0.95rem; color: var(--muted); margin-bottom: 1.4em; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .btn {
@@ -130,13 +135,9 @@ code { font: 0.92em ui-monospace, "SF Mono", Menlo, Consolas, monospace; backgro
 .page { padding: 48px 0 72px; }
 .page h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); }
 .meta { color: var(--muted); font-size: 0.92rem; }
-.lang-switch { display: inline-flex; gap: 4px; padding: 4px; background: var(--surface-2); border-radius: 999px; margin: 6px 0 24px; }
-.lang-switch a { padding: 6px 14px; border-radius: 999px; color: var(--muted); font-size: 0.9rem; font-weight: 500; }
-.lang-switch a:hover { color: var(--text); text-decoration: none; background: var(--surface); }
 .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 22px; margin: 0 0 1.5em; }
 .toc ol { margin: 0; padding-left: 1.2em; columns: 2 260px; }
 .toc li { font-size: 0.95rem; }
-.page section + section { border-top: 1px solid var(--line); margin-top: 3em; padding-top: 1em; }
 .placeholder { background: color-mix(in srgb, #ffcc00 30%, transparent); border-radius: 4px; padding: 0 3px; }
 address { font-style: normal; }
 table { border-collapse: collapse; width: 100%; margin: 0 0 1em; font-size: 0.95rem; }
@@ -164,6 +165,8 @@ details > *:last-child { padding-bottom: 6px; }
   body { font-size: 16px; }
   .nav { gap: 12px; font-size: 0.85rem; }
   .nav .hide-small { display: none; }
+  .header-end { gap: 12px; }
+  .lang { padding-left: 12px; }
   .hero { padding: 56px 0 44px; }
   .hero-icon { width: 92px; height: 92px; border-radius: 22px; }
 }

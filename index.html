@@ -3,9 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fulmo – IPTV-Player für iPhone, iPad und Mac</title>
-  <meta name="description" content="Fulmo ist ein schneller, aufgeräumter IPTV-Player für iPhone, iPad und Mac. Du bringst deine eigenen, legalen Playlists mit – Fulmo macht daraus Fernsehen.">
+  <title>Fulmo – IPTV-Player für iPhone, iPad, Mac und Apple TV</title>
+  <meta name="description" content="Fulmo ist ein schneller, aufgeräumter IPTV-Player für iPhone, iPad, Mac und Apple TV. Du bringst deine eigenen, legalen Playlists mit – Fulmo macht daraus Fernsehen.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://fulmo-app.github.io/">
+  <link rel="alternate" hreflang="de" href="https://fulmo-app.github.io/">
+  <link rel="alternate" hreflang="en" href="https://fulmo-app.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://fulmo-app.github.io/">
   <link rel="icon" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
@@ -14,11 +18,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><img src="icon.png" alt="">Fulmo</a>
-      <nav class="nav" aria-label="Hauptmenü">
-        <a href="support.html">Hilfe</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a class="hide-small" href="impressum.html">Impressum</a>
-      </nav>
+      <div class="header-end">
+        <nav class="nav" aria-label="Hauptmenü">
+          <a href="support.html">Hilfe</a>
+          <a class="hide-small" href="datenschutz.html">Datenschutz</a>
+          <a class="hide-small" href="impressum.html">Impressum</a>
+        </nav>
+        <nav class="lang" aria-label="Sprache">
+          <a lang="de" aria-current="true">Deutsch</a>
+          <a lang="en" href="en/" hreflang="en">English</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -26,8 +36,8 @@
     <section class="hero">
       <div class="wrap">
         <img class="hero-icon" src="icon.png" alt="App-Symbol von Fulmo" width="112" height="112">
-        <h1>Dein Fernsehen.<br><span class="gradient-text">Schnell wie ein Fulmo.</span></h1>
-        <p class="platforms">iPhone · iPad · Mac</p>
+        <h1>Dein Fernsehen.<br>Schnell wie ein Fulmo.</h1>
+        <p class="platforms">Für iPhone, iPad, Mac und Apple TV</p>
         <p class="lead">Fulmo ist ein aufgeräumter IPTV-Player. Du trägst deine eigene, legale M3U- oder Xtream-Playlist ein – Fulmo macht daraus Live-TV mit Programmführer, eine Film- und Serienbibliothek und Profile für alle im Haushalt.</p>
         <div class="actions">
           <!-- TODO: echten TestFlight-Link eintragen -->
@@ -81,12 +91,12 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Fulmo · ein privates Projekt von Markus Zimmermann</span>
+      <span>© 2026 Fulmo – ein privates Projekt von Markus Zimmermann</span>
       <nav aria-label="Rechtliches">
+        <a href="./">Start</a>
         <a href="support.html">Hilfe &amp; Kontakt</a>
         <a href="datenschutz.html">Datenschutz</a>
         <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html#en">Privacy (EN)</a>
       </nav>
     </div>
   </footer>
